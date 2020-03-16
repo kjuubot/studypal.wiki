@@ -2,7 +2,7 @@ Welcome to the Study Pal wiki!
 
 Live Site
 
-Background and Overview
+[Background and Overview](https://github.com/kjuubot/study-pal/wiki/Background-and-Overview)
 
 Functionality and MVP
 
