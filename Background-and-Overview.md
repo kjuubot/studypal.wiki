@@ -7,4 +7,4 @@ Users can filter by the following cafe attributes, which are scraped from Google
 * Noise level
 * ADA accessible
 
-Users don't need an account to use the app, but they can create one to save their preferences. The app solves the problem of indecision by recommending one cafe at a time. If the user isn't interested in the recommended cafe, they can roll again for a new one.
+Users don't need an account to use the app, but they can create one to save their preferences. The app helps with indecision by recommending one cafe at a time. If the user isn't interested in the recommended cafe, they can roll again for a new one.
