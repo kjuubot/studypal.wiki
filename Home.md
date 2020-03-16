@@ -3,6 +3,6 @@ Welcome to the Study Pal wiki!
 Live Site
 
 * [Background and Overview](https://github.com/kjuubot/study-pal/wiki/Background-and-Overview)
-* Functionality and MVP
+* [Functionality and MVP](https://github.com/kjuubot/study-pal/wiki/Functionality-and-MVP)
 * Technologies and Technical Challenges
 * Group Members and Work Breakdown
