@@ -1,6 +1,6 @@
 StudyPal is a cafe discovery web app made for busy students by busy students. Based on users' location and preferences for a productive study environment, it recommends a nearby cafe for them to work at.
 
-Cafe attributes are scraped from Google and Yelp and include filters for:
+Cafe attributes that users can filter by are scraped from Google and Yelp and include the following:
 * Distance (within 0.5 mi, 1 mi, 3 mi, 5 mi, 10 mi, 10+ mi)
 * WiFi
 * Credit card
