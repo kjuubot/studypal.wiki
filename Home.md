@@ -1,4 +1,4 @@
-Welcome to the Study Pal wiki!
+Welcome to the StudyPal wiki!
 
 Live Site
 
