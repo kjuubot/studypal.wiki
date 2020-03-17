@@ -4,6 +4,6 @@ StudyPal is built using the MERN stack: MongoDB/Express on the backend and React
 
 ### Frontend: React/Node.js
 
-### APIs
-
 ### Technical challenges
+
+Gathering detailed cafe data is going to be a challenge without access to Yelp's Fusion VIP API, so we're using a web scraper instead.
