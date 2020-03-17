@@ -6,7 +6,9 @@
   * Location (address or zip code)
   * Preferences
 * **Cafe profile**
+  * Name
   * Address + location on map
+  * Hours
   * Link to Google/Yelp page
 * **Preference filter**
   * Distance from current user's location
