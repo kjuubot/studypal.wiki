@@ -7,6 +7,7 @@
   * Preferences
 * **Cafe profile**
   * Name
+  * Photos
   * Address + location on map
   * Hours
   * Link to Google/Yelp page
