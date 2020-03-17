@@ -1,4 +1,4 @@
-* **Product Manager:** Joanna Jao
-* **Backend Lead:** Andy Tran
+* **Product Manager & Design:** Joanna Jao
+* **Backend Lead (Cafes):** Andy Tran
+* **Backend Lead (Users):** Fei Yang
 * **Frontend Lead:** Wilson Ngu
-* **Full-Stack Assistant:** Fei Yang
